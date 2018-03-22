@@ -4,7 +4,7 @@
 Basicament ens permet tenir projectes de python amb diferentes versions de llibreries sense que hi hagi conflictes.
 
 ### Exemple
-A continuacio hi ha un exemple de creacio de un `virtualenv`, activacio i instalacio de una llibreria
+A continuacio hi ha un exemple de creacio de un `virtualenv`, activacio i instalacio de una llibreria (clickeu la imatge)
 
 [![asciicast](https://asciinema.org/a/RvF2tONTPqrkFUqKX6R5n0RbQ.png)](https://asciinema.org/a/RvF2tONTPqrkFUqKX6R5n0RbQ)
 
