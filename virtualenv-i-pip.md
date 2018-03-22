@@ -13,3 +13,5 @@ $ pip install flask
 
 **PERO** volem instalar els paquets en el virtual env!
 I per tant hem d'activar el `virtualenv` primer.
+
+[![asciicast](https://asciinema.org/a/q1yI8PER91RJqEhoZCjF8KlXi.png)](https://asciinema.org/a/q1yI8PER91RJqEhoZCjF8KlXi)
