@@ -18,4 +18,6 @@ Per exemple
 $ pip install flask
 ```
 
-**Fer aixo nomes quan estem amb el venv activat!**
+**Fer aixo nomes quan estem amb el venv activat! Si no instalarem el paquet globalment**
+
+Per aprendre mes podeu fer `pip --help`
